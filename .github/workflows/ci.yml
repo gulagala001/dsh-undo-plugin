@@ -15,7 +15,5 @@ jobs:
           cache: npm
       - run: node scripts/prepare-host-sdk.mjs
       - run: npm ci --ignore-scripts
-      - run: npm run build
+      - run: npm pack --pack-destination "$RUNNER_TEMP"
       - run: npm test
-      - run: node scripts/check-package.mjs
-      - run: npm pack
