@@ -1,3 +1,29 @@
+# DSH Undo 0.1.20 · DSH 0.3.0-rc.1
+
+[中文](#zh-0120) · [English](#en-0120)
+
+<a id="zh-0120"></a>
+
+## 中文
+
+- 改进撤回操作的会话隔离、取消和恢复。
+- 适配 DSH 0.3.0 RC1。旧版 0.2.2 请使用对应的历史发行包。
+
+<a id="en-0120"></a>
+
+## English
+
+- Improved undo ownership, cancellation and recovery.
+- Targets DSH 0.3.0 RC1. For DSH 0.2.2, use the corresponding earlier release.
+
+## 安装 / Installation
+
+DSH **0.3.0-rc.1** · Node.js **^24.22.3 || >=26.13.1**
+
+[固定安装包 / Install package](https://github.com/gulagala001/dsh-undo-plugin/releases/download/v0.1.20-dsh.0.3.0-rc.1/gulagala001-dsh-undo-plugin-0.1.20-dsh.0.3.0-rc.1.tgz) · [SHA256SUMS](https://github.com/gulagala001/dsh-undo-plugin/releases/download/v0.1.20-dsh.0.3.0-rc.1/SHA256SUMS)
+
+---
+
 # DSH Undo 0.1.19 · DSH 0.2.2-rc.3
 
 [中文](#zh-0119) · [English](#en-0119)

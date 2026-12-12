@@ -2,7 +2,7 @@
 
 <h1 align="center">DSH Rewind</h1>
 
-> **本地开发版支持 DSH 0.3.0 Alpha 1。** 下方发布链接和版本要求对应此前的公开版本。
+> **[DSH 0.3.0 RC1 · 0.1.20](https://github.com/gulagala001/dsh-undo-plugin/releases/latest)** · 请下载 RC1 的 .tgz 包。下方旧版安装链接供 DSH 0.2.2 使用。
 
 <p align="center"><strong>把对话和 AI 改过的文件一起退回到某条消息之前，退错了还能撤销。</strong><br>DeepSeek Harness 插件</p>
 
