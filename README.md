@@ -2,16 +2,16 @@
 
 <h1 align="center">DSH Rewind</h1>
 
-> **[DSH 0.3.0 RC1 · 0.1.20](https://github.com/gulagala001/dsh-undo-plugin/releases/latest)** · 请下载 RC1 的 .tgz 包。下方旧版安装链接供 DSH 0.2.2 使用。
+> **[DSH 0.3.0 RC1 · 0.1.20](https://github.com/gulagala001/dsh-undo-plugin/releases/latest)** · 旧版 DSH 请使用[历史发行包](https://github.com/gulagala001/dsh-undo-plugin/releases)。
 
 <p align="center"><strong>把对话和 AI 改过的文件一起退回到某条消息之前，退错了还能撤销。</strong><br>DeepSeek Harness 插件</p>
 
 <p align="center"><strong>简体中文</strong> · <a href="README_EN.md">English</a></p>
 
 <p align="center">
-  <a href="https://github.com/gulagala001/dsh-undo-plugin/releases/tag/v0.1.19-dsh.0.2.2-rc.3"><img alt="DSH Rewind 0.1.19" src="https://img.shields.io/badge/release-0.1.19-0969da?style=flat-square"></a>
+  <a href="https://github.com/gulagala001/dsh-undo-plugin/releases/tag/v0.1.20-dsh.0.3.0-rc.1"><img alt="DSH Rewind 0.1.20" src="https://img.shields.io/badge/release-0.1.20-0969da?style=flat-square"></a>
   <a href="https://github.com/gulagala001/dsh-undo-plugin/releases"><img alt="GitHub 下载量" src="https://img.shields.io/github/downloads/gulagala001/dsh-undo-plugin/total?style=flat-square&amp;label=GitHub%20downloads&amp;color=0969da"></a>
-  <a href="#readme-install"><img alt="DSH 0.2.2-rc.3" src="https://img.shields.io/badge/DSH-0.2.2--rc.3-0969da?style=flat-square"></a>
+  <a href="#readme-install"><img alt="DSH 0.3.0-rc.1" src="https://img.shields.io/badge/DSH-0.3.0--rc.1-0969da?style=flat-square"></a>
   <a href="https://github.com/gulagala001/dsh-undo-plugin/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/gulagala001/dsh-undo-plugin?style=flat-square&amp;color=0969da"></a>
 </p>
 
@@ -23,17 +23,17 @@
 
 ## 快速开始
 
-**需要：** DSH **0.2.2-rc.3**，Node.js **24.9.0+**。
+**需要：** DSH **0.3.0-rc.1**，Node.js **24.22.3 (24.x) / ≥26.13.1**。
 
 ### 1. 安装
 
 在 DSH 里打开 **插件 → ＋ 添加插件**，粘贴：
 
 ```text
-https://github.com/gulagala001/dsh-undo-plugin/releases/download/v0.1.19-dsh.0.2.2-rc.3/gulagala001-dsh-undo-plugin-0.1.19-dsh.0.2.2-rc.3.tgz
+https://github.com/gulagala001/dsh-undo-plugin/releases/download/v0.1.20-dsh.0.3.0-rc.1/gulagala001-dsh-undo-plugin-0.1.20-dsh.0.3.0-rc.1.tgz
 ```
 
-等手头的任务跑完，按提示启用或重启 DSH，原来的设置和会话都还在。命令行安装、升级和卸载见[安装指南](docs/install.md)，校验文件：[SHA256SUMS](https://github.com/gulagala001/dsh-undo-plugin/releases/download/v0.1.19-dsh.0.2.2-rc.3/SHA256SUMS)。
+等手头的任务跑完，按提示启用或重启 DSH，原来的设置和会话都还在。命令行安装、升级和卸载见[安装指南](docs/install.md)，校验文件：[SHA256SUMS](https://github.com/gulagala001/dsh-undo-plugin/releases/download/v0.1.20-dsh.0.3.0-rc.1/SHA256SUMS)。
 
 ### 2. 先试一件事
 
